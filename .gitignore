@@ -1,0 +1,20 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# osm-be
+osm-be/.gradle
+osm-be/build/
+osm-be/bin/
+osm-be/src/main/resources/application.yml
+
+# osm-fe
+osm-fe/node_modules/
+osm-fe/dist/
+osm-fe/.env
+osm-fe/.env.local
